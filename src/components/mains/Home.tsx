@@ -51,7 +51,7 @@ export default function Home(){
         <StyledMain>
             <title>Home | Resume</title>
             <StyledH3>Home</StyledH3>
-            <StyledImg src="../../../public/callie.jpeg" alt="Picture of Callie"/>
+            <StyledImg src="/callie.jpeg" alt="Picture of Callie"/>
             <AboutMe>
                     Hello, my name is Callie Liu! I am currently a full-time undergraduate senior at Boston University
                     pursuing a computer science degree. <br/><br/>
