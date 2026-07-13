@@ -53,8 +53,7 @@ export default function Home(){
             <StyledH3>Home</StyledH3>
             <StyledImg src="/callie.jpeg" alt="Picture of Callie"/>
             <AboutMe>
-                    Hello, my name is Callie Liu! I am currently a full-time undergraduate senior at Boston University
-                    pursuing a computer science degree. <br/><br/>
+                    Hello, my name is Callie Liu! I am a graduate from Boston University with a B.A. degree in computer science. <br/><br/>
 
                     My interest in computer science began when I attended a girls-focused CS summer camp at BU as a
                     rising 9th grader.
